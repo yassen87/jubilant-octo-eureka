@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Apple of Fortune — 1XGAMES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Cinzel+Decorative:wght@700;900&family=Roboto:ital,wght@0,500;0,700;0,900;1,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="mobile-shell">
+    <!-- Top 1XBET Header (LOG IN & REGISTRATION replaced with 30 EGP Balance) -->
+    <header class="top-header">
+      <div class="header-left">
+        <div class="brand-logo" aria-label="1XBET">
+          <span class="brand-1x">1X</span><span class="brand-bet">BET</span>
+        </div>
+        <!-- Egypt Flag SVG -->
+        <span class="egypt-flag" title="Egypt" aria-label="Egypt">
+          <svg viewBox="0 0 30 20" width="24" height="16">
+            <rect width="30" height="6.67" y="0" fill="#CE1126" />
+            <rect width="30" height="6.67" y="6.67" fill="#FFFFFF" />
+            <rect width="30" height="6.67" y="13.33" fill="#000000" />
+            <path d="M13.6 8.2h2.8l-.5 3.6h-1.8z" fill="#C09300" />
+          </svg>
+        </span>
+      </div>
+
+      <div class="header-right">
+        <!-- Balance Display replacing LOG IN & REGISTRATION -->
+        <div class="balance-pill" aria-label="الرصيد 30 جنيه مصري">
+          <span class="balance-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="2" y="5" width="20" height="14" rx="3" />
+              <path d="M16 12h4" />
+              <circle cx="16" cy="12" r="1" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="balance-label">الرصيد</span>
+          <span class="balance-amount" id="balanceDisplay">30 EGP</span>
+        </div>
+
+        <button class="header-icon-btn" id="settingsBtn" aria-label="Settings" title="Settings">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+            <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.61-.22l-2.39.96a7.03 7.03 0 0 0-1.63-.94l-.36-2.54a.5.5 0 0 0-.5-.42h-3.84a.5.5 0 0 0-.5.42l-.36 2.54c-.58.23-1.12.55-1.63.94l-2.39-.96a.5.5 0 0 0-.61.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.13.22.4.31.61.22l2.39-.96c.51.39 1.05.71 1.63.94l.36 2.54c.05.24.26.42.5.42h3.84c.24 0 .45-.18.5-.42l.36-2.54c.58-.23 1.12-.55 1.63-.94l2.39.96c.22.09.49 0 .61-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Sub Navigation Bar -->
+    <nav class="sub-nav" aria-label="Game categories">
+      <a href="#top-events" class="nav-item" onclick="return false;">TOP-EVENTS</a>
+      <a href="#sports" class="nav-item" onclick="return false;">SPORTS</a>
+      <a href="#live" class="nav-item" onclick="return false;">LIVE</a>
+      <a href="#1xgames" class="nav-item active" onclick="return false;">1XGAMES</a>
+      <a href="#casino" class="nav-item" onclick="return false;">CASINO</a>
+      <a href="#crash" class="nav-item" onclick="return false;">Crash</a>
+    </nav>
+
+    <!-- Main Game Stage -->
+    <main class="game-stage">
+      <!-- Breadcrumb + Title Row -->
+      <div class="stage-top-bar">
+        <div class="jackpot-badge">
+          <span>JACKPOT</span>
+        </div>
+        <div class="game-title-logo">
+          <span class="title-apple">APPLE</span>
+          <span class="title-of">of</span>
+          <span class="title-fortune">FORTUNE</span>
+        </div>
+      </div>
+
+      <!-- Wooden Game Board -->
+      <section class="board-wrapper" aria-label="Apple of Fortune Game Board">
+        <!-- Decorative Vines, Pink Blossoms & Apples -->
+        <div class="vine-decor vine-top-left" aria-hidden="true"></div>
+        <div class="vine-decor vine-top-right" aria-hidden="true"></div>
+        <div class="vine-decor vine-mid-left" aria-hidden="true"></div>
+        <div class="vine-decor vine-mid-right" aria-hidden="true"></div>
+
+        <!-- Hanging Red Apples -->
+        <div class="decor-apple apple-left" aria-hidden="true"></div>
+        <div class="decor-apple apple-right" aria-hidden="true"></div>
+
+        <!-- Pink Blossoms around the wooden frame -->
+        <span class="blossom b1" aria-hidden="true"></span>
+        <span class="blossom b2" aria-hidden="true"></span>
+        <span class="blossom b3" aria-hidden="true"></span>
+        <span class="blossom b4" aria-hidden="true"></span>
+        <span class="blossom b5" aria-hidden="true"></span>
+        <span class="blossom b6" aria-hidden="true"></span>
+
+        <!-- Wooden Board Header -->
+        <div class="board-header">
+          <button class="circle-red-btn" id="infoBtn" aria-label="Game Information" title="Info">
+            <span>i</span>
+          </button>
+
+          <div class="status-banner" id="statusBanner">
+            Please place your bet
+          </div>
+
+          <button class="circle-red-btn" id="soundBtn" aria-label="Toggle Sound" title="Sound" data-muted="true">
+            <svg class="sound-icon sound-off" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+            </svg>
+            <svg class="sound-icon sound-on hidden" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- 10x5 Wooden Tiles + Stone Multiplier Column (generated by JS) -->
+        <div class="board-grid" id="boardGrid"></div>
+      </section>
+
+      <!-- Bottom Wooden Control Panel -->
+      <section class="control-dock" aria-label="Bet Controls">
+        <span class="blossom dock-b1" aria-hidden="true"></span>
+        <span class="blossom dock-b2" aria-hidden="true"></span>
+        <span class="blossom dock-b3" aria-hidden="true"></span>
+
+        <!-- Top row inside dock: Bet input + Start + Auto -->
+        <div class="dock-top-row">
+          <div class="bet-input-wrap">
+            <input
+              type="number"
+              id="betInput"
+              class="bet-input"
+              value="1"
+              min="1"
+              max="30"
+              inputmode="numeric"
+              aria-label="Bet amount in EGP"
+            />
+            <span class="bet-currency">EGP</span>
+            <button class="clear-bet-btn" id="clearBetBtn" type="button" aria-label="Clear bet">
+              &times;
+            </button>
+          </div>
+
+          <div class="action-buttons">
+            <button class="start-play-btn" id="startBtn" type="button" aria-label="Start Game">
+              <span class="play-triangle"></span>
+            </button>
+
+            <button class="auto-btn" id="autoBtn" type="button" aria-label="Auto Play">
+              AUTO
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom row inside dock: Stone preset buttons 1, 2, 3, 5, 10, 25 -->
+        <div class="stone-presets" role="group" aria-label="Quick bet amounts">
+          <button class="stone-btn active" type="button" data-amount="1">1</button>
+          <button class="stone-btn" type="button" data-amount="2">2</button>
+          <button class="stone-btn" type="button" data-amount="3">3</button>
+          <button class="stone-btn" type="button" data-amount="5">5</button>
+          <button class="stone-btn" type="button" data-amount="10">10</button>
+          <button class="stone-btn" type="button" data-amount="25">25</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Working Hours Modal (triggered on Start / Auto) -->
+  <div class="modal-overlay hidden" id="hoursModal" role="dialog" aria-modal="true" aria-labelledby="hoursModalTitle">
+    <div class="modal-card wood-modal" dir="rtl">
+      <button class="modal-close-x" id="closeHoursX" aria-label="إغلاق">&times;</button>
+      <div class="modal-icon-badge">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="12" cy="12" r="9.5" />
+          <path d="M12 7v5.2l3.4 2.1" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <h2 class="modal-title" id="hoursModalTitle">مواعيد عمل اللعبة</h2>
+      <p class="modal-message">
+        عذراً، اللعب غير متاح الآن. توجد مواعيد عمل رسمية مخصصة للعب فقط.
+      </p>
+      <div class="hours-box">
+        <div class="hours-row">
+          <span class="hours-label">مواعيد العمل اليومية:</span>
+          <span class="hours-value" id="workingHoursText">من 10:00 صباحاً حتى 10:00 مساءً</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-label">الرصيد المتاح:</span>
+          <span class="hours-value highlight-gold">30 EGP</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-label">الوقت الحالي:</span>
+          <span class="hours-value" id="currentTimeText">--:--</span>
+        </div>
+      </div>
+      <p class="modal-subnote">يرجى العودة والمحاولة مرة أخرى خلال مواعيد العمل الرسمية.</p>
+      <button class="modal-ok-btn" id="closeHoursBtn" type="button">حسناً</button>
+    </div>
+  </div>
+
+  <!-- Info Modal (triggered on red "i" button) -->
+  <div class="modal-overlay hidden" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
+    <div class="modal-card wood-modal" dir="rtl">
+      <button class="modal-close-x" id="closeInfoX" aria-label="إغلاق">&times;</button>
+      <div class="modal-icon-badge info-badge">
+        <span>i</span>
+      </div>
+      <h2 class="modal-title" id="infoModalTitle">عن لعبة Apple of Fortune</h2>
+      <p class="modal-message">
+        اختر قيمة الرهان من الأزرار الحجرية أو أدخل المبلغ يدوياً، ثم اضغط على زر البدء الأخضر لبدء الجولة وتسلق الصفوف لزيادة المضاعف حتى <strong>x349.68</strong>.
+      </p>
+      <div class="hours-box">
+        <div class="hours-row">
+          <span class="hours-label">الحد الأدنى للرهان:</span>
+          <span class="hours-value">1 EGP</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-label">الحد الأقصى للرصيد:</span>
+          <span class="hours-value highlight-gold">30 EGP</span>
+        </div>
+      </div>
+      <button class="modal-ok-btn" id="closeInfoBtn" type="button">فهمت</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
